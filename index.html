@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ab137eb865bafb629efd8dc5a67de493 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+        <div style="
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 430px;
+            z-index: 1000;
+            background-color: white;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+        ">
+            <h4 style="margin:0; text-align:center; margin-bottom:8px;">📊 Monitoreo de Medios</h4>
+
+            <div style="display:flex; gap:10px;">
+                <div style="width:55%; border-right:1px solid #ddd; padding-right:8px;">
+                    <strong>🗂️ Conflictos por tipo</strong>
+                    <div style="max-height:120px; overflow-y:auto; margin-bottom:8px;">
+                        
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:black;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Crimen organizado: <strong>3</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:blue;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Electoral: <strong>2</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:orange;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Social: <strong>1</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:green;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Medioambiental: <strong>1</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:red;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Personas indígenas desaparecidas: <strong>0</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:cadetblue;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Religioso: <strong>0</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:#f78fb3;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Agrario: <strong>0</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:gray;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Población indígena desplazada: <strong>0</strong></span>
+            </div>
+            
+            <div style="display:flex; align-items:center; margin-bottom:4px;">
+                <span style="
+                    width:10px;
+                    height:10px;
+                    border-radius:50%;
+                    background-color:purple;
+                    display:inline-block;
+                    margin-right:6px;
+                "></span>
+                <span>Político: <strong>0</strong></span>
+            </div>
+            
+                    </div>
+
+                    <strong>📅 Notas por día</strong>
+                    <div style="max-height:100px; overflow-y:auto;">
+                        
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>09/07/2026</span>
+                <span style="font-weight: bold;">7</span>
+            </div>
+            
+                    </div>
+                </div>
+
+                <div style="width:45%; padding-left:6px;">
+                    <strong>👥 Pueblos afectados</strong>
+                    <div style="max-height:120px; overflow-y:auto; margin-bottom:8px;">
+                        
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Nahuas</span>
+                <span style="font-weight: bold;">2</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Totonaco</span>
+                <span style="font-weight: bold;">1</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Náhuatl</span>
+                <span style="font-weight: bold;">1</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Zapotecos</span>
+                <span style="font-weight: bold;">1</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Wixárika</span>
+                <span style="font-weight: bold;">1</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; 
+                        margin-bottom: 2px; padding-bottom: 2px;
+                        border-bottom: 1px dashed #eee;">
+                <span>Tsotsil</span>
+                <span style="font-weight: bold;">1</span>
+            </div>
+            
+                    </div>
+
+                    <strong>🧭 Contexto</strong><br>
+                    <small><strong>Periodo:</strong> 09/07/2026 a 09/07/2026</small><br>
+                    <small><strong>Pueblo:</strong> Todos los pueblos indígenas</small>
+
+                    <hr style="margin:8px 0;">
+
+                    <strong>📌 Total de notas consultadas</strong>
+                    <div style="font-size:20px; text-align:center; font-weight:bold; color:#2c3e50; margin-top:4px;">
+                        7
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    
+            <div class="folium-map" id="map_ab137eb865bafb629efd8dc5a67de493" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ab137eb865bafb629efd8dc5a67de493 = L.map(
+                "map_ab137eb865bafb629efd8dc5a67de493",
+                {
+                    center: [23.6345, -102.5528],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_39f8ef91313fa1ca8d1c10c40818b5f8 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_39f8ef91313fa1ca8d1c10c40818b5f8.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_7a62d9411c1cebf3078546742474d4df = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_04bac860ea3e9a1b8c98d1b8eaec1ef2 = L.circleMarker(
+                [19.0386111, -98.3847222],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7a62d9411c1cebf3078546742474d4df);
+        
+    
+        var popup_9538c18329e43593ef6ea6c8087bf168 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_11175ce45302ecb7b8c7e9568ece2667 = $(`<div id="html_11175ce45302ecb7b8c7e9568ece2667" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Comunidades de Santa María Acuexcomac y San Buenaventura Nealtican</strong><br>                 <small><strong>📌Lugar:</strong> Santa María Acuexcomac, Puebla</small><br>                 <small><strong>👥Pueblo:</strong> Nahuas</small><br>                 <small><strong>🌍Tipo:</strong> Social</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     Las comunidades originarias de Santa María Acuexcomac y San Buenaventura Nealtican han alcanzado un avance jurídico                 </p>                 <a href='https://fmcholollan.org.mx/2026/07/comunidades-de-santa-maria-acuexcomac-y-san-buenaventura-nealtican-obtienen-fallos-judiciales-clave-para-la-recuperacion-y-defensa-de-su-agua/?fbclid=IwY2xjawS9B4xleHRuA2FlbQIxMABicmlkETEwOFFhc0tTOTVUWm1LRFFMc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHhzu17EyxNUdCneXSNj_SDwii0jzN__xBSOv1Np-VZ9GV9JI6ksoRrncqjuT_aem_UU6eeNrM-Qx4V8fPauQEtA' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_9538c18329e43593ef6ea6c8087bf168.setContent(html_11175ce45302ecb7b8c7e9568ece2667);
+            
+        
+
+        circle_marker_04bac860ea3e9a1b8c98d1b8eaec1ef2.bindPopup(popup_9538c18329e43593ef6ea6c8087bf168)
+        ;
+
+        
+    
+    
+            circle_marker_04bac860ea3e9a1b8c98d1b8eaec1ef2.bindTooltip(
+                `<div>
+                     Nahuas - Comunidades de Santa María Acuexcomac y San Buenaventura Nealtican
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_7a62d9411c1cebf3078546742474d4df.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_3d7d669d3d4105b02b3d67166b5b945b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_47b6a1c530134b5a0cbebf968be21cf8 = L.circleMarker(
+                [17.8738154, -100.8115232],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3d7d669d3d4105b02b3d67166b5b945b);
+        
+    
+        var popup_1dbf6c001b6b8827383407ad06a6d1f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_061289bb165b2d00806303410bda4be8 = $(`<div id="html_061289bb165b2d00806303410bda4be8" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Llegan militares a ejido serrano en Coyuca de Catalán; cesan ataques</strong><br>                 <small><strong>📌Lugar:</strong> Guajes de Ayala, Guerrero</small><br>                 <small><strong>👥Pueblo:</strong> Náhuatl</small><br>                 <small><strong>🌍Tipo:</strong> Crimen organizado</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     A las 7 de la mañana de este jueves llegó a las comunidades del ejido Guajes de Ayala                 </p>                 <a href='https://suracapulco.mx/llegan-militares-a-ejido-serrano-en-coyuca-de-catalan-cesan-ataques-video/' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_1dbf6c001b6b8827383407ad06a6d1f1.setContent(html_061289bb165b2d00806303410bda4be8);
+            
+        
+
+        circle_marker_47b6a1c530134b5a0cbebf968be21cf8.bindPopup(popup_1dbf6c001b6b8827383407ad06a6d1f1)
+        ;
+
+        
+    
+    
+            circle_marker_47b6a1c530134b5a0cbebf968be21cf8.bindTooltip(
+                `<div>
+                     Náhuatl - Llegan militares a ejido serrano en Coyuca de Catalán; cesan ataques
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a5cf0a1642f63a6b3727e76589156d0c = L.circleMarker(
+                [22.042186, -103.738634],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3d7d669d3d4105b02b3d67166b5b945b);
+        
+    
+        var popup_873477bd2ea7c2b9aaec5941c89bb8a1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4badb69a71944acb19817b0def1f5673 = $(`<div id="html_4badb69a71944acb19817b0def1f5673" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Comunicado De La Comunidad Indígena Autónoma, Wixárika- Tepehuana De San Lorenzo De Azqueltán</strong><br>                 <small><strong>📌Lugar:</strong> San Lorenzo de Atzqueltán, Jalisco</small><br>                 <small><strong>👥Pueblo:</strong> Wixárika</small><br>                 <small><strong>🌍Tipo:</strong> Crimen organizado</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     Por segundo día la comunidad indígena autónoma, wixárika y tepehuana de San Lorenzo de Azqueltán                 </p>                 <a href='https://www.congresonacionalindigena.org/2026/07/09/comunicado-de-la-comunidad-indigena-autonoma-wixarika-tepehuana-de-san-lorenzo-de-azqueltan/' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_873477bd2ea7c2b9aaec5941c89bb8a1.setContent(html_4badb69a71944acb19817b0def1f5673);
+            
+        
+
+        circle_marker_a5cf0a1642f63a6b3727e76589156d0c.bindPopup(popup_873477bd2ea7c2b9aaec5941c89bb8a1)
+        ;
+
+        
+    
+    
+            circle_marker_a5cf0a1642f63a6b3727e76589156d0c.bindTooltip(
+                `<div>
+                     Wixárika - Comunicado De La Comunidad Indígena Autónoma, Wixárika- Tepehuana De San Lorenzo De Azqueltán
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_efed709bde48696b121b1c607dca5cf2 = L.circleMarker(
+                [17.0247264, -92.7472301],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3d7d669d3d4105b02b3d67166b5b945b);
+        
+    
+        var popup_e8216a8dd9c7f1200779c3dc58ba2ac8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_84a6bd414fc37200ef8b4e6211e8deb7 = $(`<div id="html_84a6bd414fc37200ef8b4e6211e8deb7" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Violencia en Chiapas deja ejecuciones y confrontación en zonas indígenas</strong><br>                 <small><strong>📌Lugar:</strong> El Bosque, Chiapas</small><br>                 <small><strong>👥Pueblo:</strong> Tsotsil</small><br>                 <small><strong>🌍Tipo:</strong> Crimen organizado</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     Con operativos de las Fuerzas especiales del grupo Pakal en varios municipios de la entidad                 </p>                 <a href='https://www.posta.com.mx/mexico/violencia-en-chiapas-deja-ejecuciones-y-confrontacion-en-zonas-indigenas/vl2229095' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_e8216a8dd9c7f1200779c3dc58ba2ac8.setContent(html_84a6bd414fc37200ef8b4e6211e8deb7);
+            
+        
+
+        circle_marker_efed709bde48696b121b1c607dca5cf2.bindPopup(popup_e8216a8dd9c7f1200779c3dc58ba2ac8)
+        ;
+
+        
+    
+    
+            circle_marker_efed709bde48696b121b1c607dca5cf2.bindTooltip(
+                `<div>
+                     Tsotsil - Violencia en Chiapas deja ejecuciones y confrontación en zonas indígenas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_3d7d669d3d4105b02b3d67166b5b945b.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_50b79d01fdd7b3485e6f3c160b1489a6 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_50b79d01fdd7b3485e6f3c160b1489a6.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_6257b2997e04d3c9760d3c9b89acbc10 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_6257b2997e04d3c9760d3c9b89acbc10.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_cbbce5b9308cbf5a83defee0cbd8fec4 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_898257815ca3b1fca6510a3ea29369b0 = L.circleMarker(
+                [19.9196856, -96.7338333],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_cbbce5b9308cbf5a83defee0cbd8fec4);
+        
+    
+        var popup_5a463da483f03d45d22c0ee4dcc59f7e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1ac5ef4ec6c70f4da6bcc70c61505c45 = $(`<div id="html_1ac5ef4ec6c70f4da6bcc70c61505c45" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Comunidades del Totonacapan exigen remediación por daños de industria petrolera y fracking</strong><br>                 <small><strong>📌Lugar:</strong> Totonacapan, Veracruz</small><br>                 <small><strong>👥Pueblo:</strong> Totonaco</small><br>                 <small><strong>🌍Tipo:</strong> Medioambiental</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     Los daños causados afectan el acceso al agua y amenazan cultivos ancestrales como la vainilla de Papantla                 </p>                 <a href='https://fabricadeperiodismo.com/noticias/totonacapan-fracking/' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_5a463da483f03d45d22c0ee4dcc59f7e.setContent(html_1ac5ef4ec6c70f4da6bcc70c61505c45);
+            
+        
+
+        circle_marker_898257815ca3b1fca6510a3ea29369b0.bindPopup(popup_5a463da483f03d45d22c0ee4dcc59f7e)
+        ;
+
+        
+    
+    
+            circle_marker_898257815ca3b1fca6510a3ea29369b0.bindTooltip(
+                `<div>
+                     Totonaco - Comunidades del Totonacapan exigen remediación por daños de industria petrolera y fracking
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_cbbce5b9308cbf5a83defee0cbd8fec4.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_7929462dcae403357d511552d31392e4 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_7929462dcae403357d511552d31392e4.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_e1b12823ef9696f8bfaa6b9176169932 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_e1b12823ef9696f8bfaa6b9176169932.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_d669186d31ca91f5fea030c9a080e695 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3cbf6f5ffd696a5399f1f0ff74b8a48f = L.circleMarker(
+                [16.0171601, -96.2529335],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_d669186d31ca91f5fea030c9a080e695);
+        
+    
+        var popup_69b92e434fb0b77217c195a005da258f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c32f196899b253e15086171808b6b8f = $(`<div id="html_0c32f196899b253e15086171808b6b8f" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Santiago Xanica: firman pacto de civilidad ante tensión por elección extraordinaria</strong><br>                 <small><strong>📌Lugar:</strong> Santiago Xanica, Oaxaca</small><br>                 <small><strong>👥Pueblo:</strong> Zapotecos</small><br>                 <small><strong>🌍Tipo:</strong> Electoral</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     Los reclamos del expresidente municipal de Santiago Xanica                 </p>                 <a href='https://www.educaoaxaca.org/santiago-xanica-firman-pacto-de-civilidad-ante-tension-por-eleccion-extraordinaria/' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_69b92e434fb0b77217c195a005da258f.setContent(html_0c32f196899b253e15086171808b6b8f);
+            
+        
+
+        circle_marker_3cbf6f5ffd696a5399f1f0ff74b8a48f.bindPopup(popup_69b92e434fb0b77217c195a005da258f)
+        ;
+
+        
+    
+    
+            circle_marker_3cbf6f5ffd696a5399f1f0ff74b8a48f.bindTooltip(
+                `<div>
+                     Zapotecos - Santiago Xanica: firman pacto de civilidad ante tensión por elección extraordinaria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ecf24bfb98720428527c24974d59af13 = L.circleMarker(
+                [19.3281558, -99.6041444],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_d669186d31ca91f5fea030c9a080e695);
+        
+    
+        var popup_5f483ae07429f4f8b7df92a58f3f8203 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b59d370f2a3e0310280239fc8101ab49 = $(`<div id="html_b59d370f2a3e0310280239fc8101ab49" style="width: 100.0%; height: 100.0%;">             <div style="width:280px;">                 <strong>Se Ampara Contra El Ayuntamiento La Líder Indígena Diana Juárez</strong><br>                 <small><strong>📌Lugar:</strong> San Mateo Otzacatipan, Estado de México</small><br>                 <small><strong>👥Pueblo:</strong> Nahuas</small><br>                 <small><strong>🌍Tipo:</strong> Electoral</small><br>                 <small><strong>📅Fecha:</strong> 09/07/2026</small><br>                 <p style="font-size:11px;">                     La aspirante a representante indígena de Toluca por la etnia náhuatl                 </p>                 <a href='https://www.facebook.com/photo.php?fbid=1853377506001333&set=a.718457652826663&type=3&mibextid=wwXIfr&rdid=Zo1F7yRKTeTM9VpX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18kXqWTHH9%2F%3Fmibextid%3DwwXIfr' target='_blank'>Ver más información</a>             </div>             </div>`)[0];
+                popup_5f483ae07429f4f8b7df92a58f3f8203.setContent(html_b59d370f2a3e0310280239fc8101ab49);
+            
+        
+
+        circle_marker_ecf24bfb98720428527c24974d59af13.bindPopup(popup_5f483ae07429f4f8b7df92a58f3f8203)
+        ;
+
+        
+    
+    
+            circle_marker_ecf24bfb98720428527c24974d59af13.bindTooltip(
+                `<div>
+                     Nahuas - Se Ampara Contra El Ayuntamiento La Líder Indígena Diana Juárez
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_d669186d31ca91f5fea030c9a080e695.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var feature_group_f05134a57aa58a65acda52ae95456316 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_f05134a57aa58a65acda52ae95456316.addTo(map_ab137eb865bafb629efd8dc5a67de493);
+        
+    
+            var layer_control_e3ef012c2e4fbe5b20493d7703655114_layers = {
+                base_layers : {
+                    "Conflictos" : tile_layer_39f8ef91313fa1ca8d1c10c40818b5f8,
+                },
+                overlays :  {
+                    "Social" : feature_group_7a62d9411c1cebf3078546742474d4df,
+                    "Crimen organizado" : feature_group_3d7d669d3d4105b02b3d67166b5b945b,
+                    "Personas ind\u00edgenas desaparecidas" : feature_group_50b79d01fdd7b3485e6f3c160b1489a6,
+                    "Religioso" : feature_group_6257b2997e04d3c9760d3c9b89acbc10,
+                    "Medioambiental" : feature_group_cbbce5b9308cbf5a83defee0cbd8fec4,
+                    "Agrario" : feature_group_7929462dcae403357d511552d31392e4,
+                    "Poblaci\u00f3n ind\u00edgena desplazada" : feature_group_e1b12823ef9696f8bfaa6b9176169932,
+                    "Electoral" : feature_group_d669186d31ca91f5fea030c9a080e695,
+                    "Pol\u00edtico" : feature_group_f05134a57aa58a65acda52ae95456316,
+                },
+            };
+            let layer_control_e3ef012c2e4fbe5b20493d7703655114 = L.control.layers(
+                layer_control_e3ef012c2e4fbe5b20493d7703655114_layers.base_layers,
+                layer_control_e3ef012c2e4fbe5b20493d7703655114_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_ab137eb865bafb629efd8dc5a67de493);
+
+        
+    
+            map_ab137eb865bafb629efd8dc5a67de493.fitBounds(
+                [[19.9196856, -96.7338333], [17.8738154, -100.8115232], [16.0171601, -96.2529335], [22.042186, -103.738634], [17.0247264, -92.7472301], [19.0386111, -98.3847222], [19.3281558, -99.6041444]],
+                {}
+            );
+        
+</script>
+</html>
